@@ -1,0 +1,148 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1756507911807,181,1. Login,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,6363,512,1,1,null,0,57,16
+1756507911859,181,1.1 /login,200,OK,Flight_Search_App 1-1,text,true,,6363,512,1,1,http://localhost:5001/search.html,176,0,16
+1756507911859,176,1.1 /login-0,302,Found,Flight_Search_App 1-1,text,true,,392,227,1,1,http://localhost:5001/login,176,0,16
+1756507912037,3,1.1 /login-1,200,OK,Flight_Search_App 1-1,text,true,,5971,285,1,1,http://localhost:5001/search.html,3,0,0
+1756507912483,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2666,0
+1756507915147,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-11,157,0,0
+1756507915308,160,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2074,0
+1756507917379,160,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-25,160,0,0
+1756507917543,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4767,0
+1756507922309,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-17,157,0,0
+1756507922470,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3579,0
+1756507926048,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-26,156,0,0
+1756507926208,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2563,0
+1756507928770,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-16,157,0,0
+1756507928929,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3342,0
+1756507932270,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-11,156,0,0
+1756507932428,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2932,0
+1756507935358,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-07,156,0,0
+1756507935517,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2712,0
+1756507938227,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-18,157,0,0
+1756507938388,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4160,0
+1756507942546,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-30,157,0,0
+1756507942706,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2284,0
+1756507944989,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-19,157,0,0
+1756507945149,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3964,0
+1756507949112,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-24,157,0,0
+1756507949271,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3001,0
+1756507952269,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-09,157,0,0
+1756507952429,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4404,0
+1756507956831,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-04,156,0,0
+1756507956990,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3451,0
+1756507960442,161,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3536,5
+1756507963977,161,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-18,160,0,5
+1756507964140,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4939,0
+1756507969078,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-21,158,0,0
+1756507969238,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4524,0
+1756507973761,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-08-30,156,0,0
+1756507973919,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4045,0
+1756507977962,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-23,156,0,0
+1756507978121,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2859,0
+1756507980978,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-19,157,0,0
+1756507981138,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2375,0
+1756507983512,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-04,157,0,0
+1756507983671,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4276,0
+1756507987944,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-05,157,0,0
+1756507988103,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4411,0
+1756507992515,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3472,3
+1756507995986,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-13,158,0,3
+1756507996146,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4144,0
+1756508000289,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-17,157,0,0
+1756508000450,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2189,0
+1756508002638,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-08,156,0,0
+1756508002797,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4054,0
+1756508006851,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4093,0
+1756508010945,159,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3211,2
+1756508014156,159,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-20,158,0,2
+1756508014317,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4067,0
+1756508018385,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4500,2
+1756508022883,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-09,157,0,2
+1756508023043,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2010,0
+1756508025052,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-13,156,0,0
+1756508025210,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3262,0
+1756508028471,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-22,157,0,0
+1756508028630,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,2260,0
+1756508030891,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4457,0
+1756508035348,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4631,0
+1756508039980,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2713,3
+1756508042693,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-01,157,0,3
+1756508042851,155,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4174,0
+1756508047024,155,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-22,155,0,0
+1756508047180,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4083,0
+1756508051264,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3664,2
+1756508054926,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-23,157,0,2
+1756508055086,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4075,0
+1756508059159,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-20,156,0,0
+1756508059317,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3175,0
+1756508062491,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-06,156,0,0
+1756508062649,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2229,0
+1756508064877,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-17,157,0,0
+1756508065036,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4547,0
+1756508069582,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-05,157,0,0
+1756508069741,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4511,0
+1756508074253,159,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4648,3
+1756508078900,159,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-26,159,0,3
+1756508079061,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2207,0
+1756508081267,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-08,157,0,0
+1756508081426,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3506,0
+1756508084931,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-02,157,0,0
+1756508085090,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3428,0
+1756508088517,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-11,156,0,0
+1756508088675,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2613,0
+1756508091287,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-03,157,0,0
+1756508091445,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4649,0
+1756508096095,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4655,0
+1756508100751,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3159,0
+1756508103911,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2453,1
+1756508106363,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-01,157,0,1
+1756508106522,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3200,0
+1756508109722,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3758,2
+1756508113479,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-27,157,0,2
+1756508113640,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,2148,0
+1756508115789,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3540,2
+1756508119328,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-14,157,0,2
+1756508119487,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2830,0
+1756508122316,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-08,156,0,0
+1756508122474,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3132,0
+1756508125605,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-04,156,0,0
+1756508125763,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4631,0
+1756508130394,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4404,1
+1756508134797,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-06,156,0,1
+1756508134955,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3888,0
+1756508138842,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-25,157,0,0
+1756508139001,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4501,0
+1756508143503,158,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3246,3
+1756508146748,158,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-21,158,0,3
+1756508146908,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4312,0
+1756508151220,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4529,0
+1756508155750,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,2566,0
+1756508158317,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3512,1
+1756508161828,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-10,156,0,1
+1756508161986,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4478,0
+1756508166462,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-31,157,0,0
+1756508166622,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4499,0
+1756508171121,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,3188,2
+1756508174309,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-16,156,0,2
+1756508174466,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2480,0
+1756508176945,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-11-05,156,0,0
+1756508177103,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3697,0
+1756508180801,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3203,0
+1756508184005,159,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2048,3
+1756508186052,159,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-15,159,0,3
+1756508186213,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,4707,0
+1756508190918,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-09-29,156,0,0
+1756508191076,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4576,0
+1756508195653,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2325,2
+1756508197977,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-27,157,0,2
+1756508198136,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,2989,0
+1756508201126,157,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2345,2
+1756508203469,157,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-29,157,0,2
+1756508203628,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,3056,0
+1756508206685,156,2. Search_Flight,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,330,288,1,1,null,0,2594,1
+1756508209279,156,2.1 api/search,200,OK,Flight_Search_App 1-1,text,true,,330,288,1,1,http://localhost:5001/api/search?from=Toronto&to=Calgary&date=2025-10-12,155,0,1
+1756508209437,0,2. Search_Flight,200,"Number of samples in transaction : 0, number of failing samples : 0",Flight_Search_App 1-1,,true,,0,0,1,1,null,0,4751,0
+1756508214188,156,3. Logout,200,"Number of samples in transaction : 1, number of failing samples : 0",Flight_Search_App 1-1,,true,,3283,746,1,1,null,0,1,0
+1756508214188,156,3.1 /logout,200,OK,Flight_Search_App 1-1,text,true,,3283,746,1,1,http://localhost:5001/,154,0,0
+1756508214188,154,3.1 /logout-0,302,Found,Flight_Search_App 1-1,text,true,,246,376,1,1,http://localhost:5001/logout,154,0,0
+1756508214342,2,3.1 /logout-1,200,OK,Flight_Search_App 1-1,text,true,,3037,370,1,1,http://localhost:5001/,2,0,0
